@@ -2,7 +2,7 @@
 import json
 
 DATA_FILE = "/Users/sxa/Documents/matrading/stock_data/strategy_data.json"
-OUTPUT_FILE = "/Users/sxa/Documents/matrading/stock_data/ma_strategy_dashboard.html"
+OUTPUT_FILE = "/Users/sxa/Documents/matrading/stock_data/index.html"
 
 with open(DATA_FILE, "r", encoding="utf-8") as f:
     stock_data = json.load(f)

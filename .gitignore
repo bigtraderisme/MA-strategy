@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw data (not needed, QFQ data is sufficient)
+*_daily_raw.csv
+
+# Adj factor CSVs (intermediate products)
+*_adj_factor.csv
+
+# Non-MA-strategy files
+gen_dashboard.py
+stock_dashboard.html
+
+# Duplicate reports
+data_quality_report.json
+
+# macOS
+.DS_Store
+
+# WorkBuddy (project management)
+.workbuddy/
